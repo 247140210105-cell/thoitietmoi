@@ -29,7 +29,7 @@ COUNTRY = "VN"
 
 EMAIL_SENDER = "247140210105@hpu2.edu.vn"
 EMAIL_PASSWORD = "123456Aa@"
-EMAIL_RECEIVER = "trai2526200@gmail.com"
+EMAIL_RECEIVER = "trai25262006@gmail.com"
 
 # ==============================
 # LẤY DỮ LIỆU THỜI TIẾT
